@@ -85,6 +85,7 @@ También es posible integrarlo en combinacion con Claude Code como front-end, co
 |---|---|---|---|
 | Qwen2.5-0.5B-Unfettered * | 1 GB | 1 GB | `ollama run hf.co/josephmayo/Qwen2.5-0.5B-Unfettered` |
 | Cygnis Alpha | 1.5 GB | 1.5 GB | `ollama run CygnisAI/Cygnis-Alpha-1.7B-v0.1` |
+| Qwen2.5:1.5b * | 1 GB | 1 GB | `ollama run qwen2.5:1.5b` |
 | DeepSeek-R1:1.5B * | 1.1 GB | 2 GB | `ollama run deepseek-r1:1.5b` |
 | Gemma 3 Mini | 1 GB | 4 GB | `ollama run gemma3:1b` |
 | Llama 3.2 * | 1.3 GB | 4 GB | `ollama run llama3.2:1b` |
