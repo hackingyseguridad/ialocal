@@ -89,6 +89,7 @@ También es posible integrarlo en combinacion con Claude Code como front-end, co
 | DeepSeek-R1:1.5B * | 1.1 GB | 2 GB | `ollama run deepseek-r1:1.5b` |
 | Gemma 3 Mini | 1 GB | 4 GB | `ollama run gemma3:1b` |
 | Llama 3.2 * | 1.3 GB | 4 GB | `ollama run llama3.2:1b` |
+| Qwen3:0.6b * | 1.5 GB | 4 GB | `ollama run qwen3:0.6b` |
 | Granite3-dense / granite3.1-dense | 8 GB | 16 GB | `ollama run granite3.1-dense` |
 | Qwen3:4b * | 2.6 GB  | 6 GB | `ollama run qwen3:4b` |
 | WhiteRabbitNeo 7B | 4.5 GB | 8 GB | `ollama run WhiteRabbitNeo/WhiteRabbitNeo-2.5-Qwen-2.5-Coder-7B` |
