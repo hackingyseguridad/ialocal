@@ -109,7 +109,7 @@ Para usar un modelo local con **Claude Code** necesita: **tool calling** (etique
 | GPT-OSS 20B * | 13 GB | 16 GB | `ollama run gpt-oss:20b` | **Sí** |
 | phi4-mini * | 2.5 GB | 3 GB | `ollama run phi4-mini` | Sí |
 | Mistral-Small | 13 GB | 16 GB | `ollama run mistral-small` | **Sí** |
-| WhiteRabbitNeo 7B (lazarevtill) | 15 GB | 16 GB | `ollama run lazarevtill/WhiteRabbitNeo-2.5-Qwen-2.5-Coder-7B` | No |
+| WhiteRabbitNeo 7B | 15 GB | 16 GB | `ollama run lazarevtill/WhiteRabbitNeo-2.5-Qwen-2.5-Coder-7B` | No |
 | Command-R | 20 GB | 24 GB | `ollama run command-r` | Sí |
 | Qwen2.5-coder:32b | 20 GB | 32 GB | `ollama run qwen2.5-coder:32b` | **Sí** |
 | Qwen3:32b | 20 GB | 32 GB | `ollama run qwen3:32b` | **Sí** |
