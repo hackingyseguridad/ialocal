@@ -79,11 +79,9 @@ ollama run llama3.2:1b
 
 También es posible integrarlo en combinacion con Claude Code como front-end, con OpenCode, Codex, con en mismo patrón de comando.
 
-###  Modelos en local offline Ollama recomendados  ( * sin GPU )
+###  Modelos en local offline Ollama recomendados  ( * sin GPU ) compatibles con Claude Code
 
-## Modelos Ollama compatibles con Claude Code
-
-Para usar un modelo local con **Claude Code** necesita: **tool calling** (etiqueta `tools` en [ollama.com/library](https://ollama.com/library)), **contexto largo** (32k-64k tokens) y buena capacidad de seguir instrucciones agénticas (encadenar Read/Edit/Bash sin romper el JSON).
+Para usar un modelo local con **Claude Code** necesita: **Tool calling** (etiqueta `tools` en [ollama.com/library](https://ollama.com/library)), **contexto largo** (32k-64k tokens) y buena capacidad de seguir instrucciones agénticas (encadenar Read/Edit/Bash sin romper el JSON).
 
 | Modelo | -Peso- | -RAM- | Comando en Ollama | Tool Calling |
 |---|---|---|---|---|
