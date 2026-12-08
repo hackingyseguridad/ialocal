@@ -85,7 +85,7 @@ También es posible integrarlo en combinacion con Claude Code como front-end, co
 
 Para usar un modelo local con **Claude Code** necesita: **tool calling** (etiqueta `tools` en [ollama.com/library](https://ollama.com/library)), **contexto largo** (32k-64k tokens) y buena capacidad de seguir instrucciones agénticas (encadenar Read/Edit/Bash sin romper el JSON).
 
-| Modelo | - Peso | - RAM | Comando en Ollama | Tool Calling |
+| Modelo | -Peso- | -RAM- | Comando en Ollama | Tool Calling |
 |---|---|---|---|---|
 | Qwen2.5-0.5B * | 1 GB | 1 GB | `ollama run hf.co/josephmayo/Qwen2.5-0.5B-Unfettered` | No |
 | Cygnis Alpha | 1.5 GB | 1.5 GB | `ollama run CygnisAI/Cygnis-Alpha-1.7B-v0.1` | No |
