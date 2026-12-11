@@ -95,6 +95,7 @@ Para usar un modelo local con **Claude Code** necesita: **Tool calling** (etique
 | Qwen3:0.6b * | 1.5 GB | 4 GB | `ollama run qwen3:0.6b` | - |
 | Qwen3:1.7b * | 1.5 GB | 4 GB | `ollama run qwen3:1.7b` | - |
 | Granite3.1-dense | 8 GB | 16 GB | `ollama run granite3.1-dense` | Sí |
+| phi4-mini * | 2.5 GB | 3 GB | `ollama run phi4-mini` | Sí |
 | Qwen3:4b * | 2.6 GB | 6 GB | `ollama run qwen3:4b` | Sí |
 | WhiteRabbitNeo 7B | 4.5 GB | 8 GB | `ollama run WhiteRabbitNeo/WhiteRabbitNeo-2.5-Qwen-2.5-Coder-7B` | No |
 | Qwen3:8b * | 5.2 GB | 8 GB | `ollama run qwen3:8b` | **Sí** |
@@ -106,7 +107,6 @@ Para usar un modelo local con **Claude Code** necesita: **Tool calling** (etique
 | Qwen3:14b | 9 GB | 16 GB | `ollama run qwen3:14b` | **Sí** |
 | DeepSeek-Coder-V2:16B * | 8.9 GB | 16 GB | `ollama run deepseek-coder-v2:16b` | No |
 | GPT-OSS 20B * | 13 GB | 16 GB | `ollama run gpt-oss:20b` | **Sí** |
-| phi4-mini * | 2.5 GB | 3 GB | `ollama run phi4-mini` | Sí |
 | Mistral-Small | 13 GB | 16 GB | `ollama run mistral-small` | **Sí** |
 | WhiteRabbitNeo 7B | 15 GB | 16 GB | `ollama run lazarevtill/WhiteRabbitNeo-2.5-Qwen-2.5-Coder-7B` | No |
 | Command-R | 20 GB | 24 GB | `ollama run command-r` | Sí |
