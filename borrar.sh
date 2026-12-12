@@ -35,3 +35,4 @@ sudo rm /var/log/*.log.*.gz /var/log/*.gz 2>/dev/null
 echo 
 
 find / -type f -name '*-partial*'
+rm /usr/share/ollama/.ollama/models/blobs/*partial*
