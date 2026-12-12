@@ -31,8 +31,8 @@ darán muchos problemas.  **Modelos recomendados por compatibilidad avanzada:** 
 | Agente (Herramienta)      | Modelo IA local Offline | Comando: Ollama + Agente + Modelo (Kali/Pentesting) |
 |---------------------------|-----------------------------------------------|---------|
 | **OLLAMA**                | `deepseek-coder-v2:16b` | `ollama run deepseek-coder-v2:16b` |
-| **OLLAMA + OpenCode**     | `Qwen3.8-27b` | `ollama launch opencode --model qwen3.8-27b` |
-| **OLLAMA + Claude Code**  | `Qwen3.8-27b` | `ollama launch claude --model qwen3.8-27b` |
+| **OLLAMA + OpenCode**     | `Qwen3.8-27b` | `ollama launch opencode --model qwen3.8:27b` |
+| **OLLAMA + Claude Code**  | `Qwen3.8-27b` | `ollama launch claude --model qwen3.8:27b` |
 | **OLLAMA + Codex CLI**    | `gpt-oss:20b` | `codex --oss --local-provider ollama --model gpt-oss:20b` |
 | **OLLAMA + Harness**      | `deepseek-coder-v2:16b` | `harness run -model deepseek-coder-v2:16b` |
 
