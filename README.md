@@ -113,6 +113,7 @@ Para usar un modelo local con **Claude Code** necesita: **Tool calling** (etique
 | Qwen2.5-coder:32b | 20 GB | 32 GB | `ollama run qwen2.5-coder:32b` | **Sí** |
 | Qwen3:32b | 20 GB | 32 GB | `ollama run qwen3:32b` | **Sí** |
 | qwen3.8:27b * | 18 GB | 32 GB | `ollama run qwen3.8:27b` | Sí |
+| qwen3.8:35b * | 18 GB | 32 GB | `ollama run qwen3.8:35b` | Sí |
 | Mixtral 8x7B * | 26 GB | 32 GB | `ollama run mixtral` | Sí |
 | Qwen3-Coder-30B-A3B-Instruct | 19 GB | 32 GB | `ollama run hf.co/moophlo/Qwen3-Coder-30B-A3B-Instruct-GGUF:Q4_K_M` | **Sí** |
 | Llama3-Groq-Tool-Use:70b | 40 GB | 48 GB | `ollama run llama3-groq-tool-use:70b` | **Sí** |
