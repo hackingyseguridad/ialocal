@@ -245,6 +245,7 @@ Qwen 2.5
 | OpenCode | <https://opencode.ai/> |
 | QWEN Code | <https://qwen.ai/qwencode> |
 | Qwen3.8-27B | <https://huggingface.co/Qwen/Qwen3.8-27B> |
+| Qwen4-27B ab | <https://https://huggingface.co/Qwen/Qwen4-35B-A3B> |
 | Repositorio OpenAI Codex (Apache-2.0, Rust) | <https://github.com/openai/codex> |
 | Kali Linux | <https://kali.org/get-kali/> |
 | Enlace adicional | <http://goo.gl/ID8XBX> |
