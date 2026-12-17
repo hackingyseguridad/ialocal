@@ -252,6 +252,7 @@ Qwen4:35b-ab abliteado!
 | QWEN Code | <https://qwen.ai/qwencode> |
 | Qwen3.8-27B | <https://huggingface.co/Qwen/Qwen3.8-27B> |
 | Qwen4-27B a3b | <https://https://huggingface.co/Qwen/Qwen4-35B-A3B> |
+| cabalbl4/qwen4-35b-a3b:q4_K_M-mtp | <https://ollama.com/cabalbl4/qwen4-35b-a3b:q4_K_M-mtp> |
 | Repositorio OpenAI Codex (Apache-2.0, Rust) | <https://github.com/openai/codex> |
 | Kali Linux | <https://kali.org/get-kali/> |
 | Enlace adicional | <http://goo.gl/ID8XBX> |
