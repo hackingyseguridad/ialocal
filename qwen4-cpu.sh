@@ -2,7 +2,7 @@
 # Qwen4-35B-A3B en CPU con Ollama, para un PC con 32 GB de RAM.
 # Compatible con shells antiguos: sintaxis POSIX simple, sin arrays
 # ni construcciones modernas de bash.
-# hackingysegurida.com 2026
+# hackingyseguridad.com 2026
 #
 # Uso:
 #   sh qwen4-cpu.sh          descarga, crea la variante CPU y la arranca
