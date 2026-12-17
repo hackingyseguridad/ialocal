@@ -259,7 +259,7 @@ Qwen 2.5
 #
 
 <p align="center">
-  <a href="http://www.hackingyseguridad.com/">https://www.hackingyseguridad.com/</a>
+  <a href="http://www.hackingyseguridad.com/">http://www.hackingyseguridad.com/</a>
 </p>
 
 
