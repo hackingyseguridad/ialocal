@@ -215,13 +215,19 @@ Este proyecto se distribuye junto con un [descargo de responsabilidad](./DISCLAM
 
 ---
 
-DeepSeel 1.5b
+DeepSeek 1.5b
 
 <img style="float:left" alt="http://hackingyseguridad.com/" src="https://github.com/hackingyseguridad/ialocal/blob/main/opencode.png">
 
-Qwen 2.5
+Qwen2.5
 
 <img style="float:left" alt="http://hackingyseguridad.com/" src="https://github.com/hackingyseguridad/ialocal/blob/main/qwen2.png">
+
+Qwen4:35b-ab abliteado! 
+
+<img style="float:left" alt="http://hackingyseguridad.com/" src="https://github.com/hackingyseguridad/ialocal/blob/main/qwen4.png">
+
+
 
 ---
 
