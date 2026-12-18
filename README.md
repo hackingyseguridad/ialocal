@@ -79,53 +79,10 @@ ollama run llama3.2:1b
 
 También es posible integrarlo en combinacion con Claude Code como front-end, con OpenCode, Codex, con en mismo patrón de comando.
 
-###  Modelos en local offline Ollama recomendados  ( * sin GPU ) compatibles con tool calling
+### Top 10 recomendados, sin GPU, con CPU y <32 GB de RAM para: Cyber, Pentesting, Hacking, vulnerabilidades 
 
 **Tool calling**, permite ejecutar de forma externa al modelo, comandos en el sistema operativo sobre el que correo; 
 Para usar un modelo local con **Claude Code** necesita: **Tool calling** (etiqueta `tools` en [ollama.com/library](https://ollama.com/library)), **contexto largo** (32k-64k tokens) y buena capacidad de seguir instrucciones agénticas (encadenar Read/Edit/Bash sin romper el JSON).
-
-| Modelo | -Peso- | -RAM- | Comando en Ollama | Tool Calling |
-|---|---|---|---|---|
-| Qwen2.5-0.5B * | 1 GB | 1 GB | `ollama run hf.co/josephmayo/Qwen2.5-0.5B-Unfettered` | No |
-| Cygnis Alpha | 1.5 GB | 1.5 GB | `ollama run CygnisAI/Cygnis-Alpha-1.7B-v0.1` | No |
-| Qwen2.5:1.5b * | 1 GB | 1 GB | `ollama run qwen2.5:1.5b` | -  |
-| DeepSeek-R1:1.5B * | 1.1 GB | 2 GB | `ollama run deepseek-r1:1.5b` | No |
-| Gemma 3 Mini | 1 GB | 4 GB | `ollama run gemma3:1b` | No |
-| Llama 3.2 * | 1.3 GB | 4 GB | `ollama run llama3.2:1b` | - |
-| Qwen3:0.6b * | 1.5 GB | 4 GB | `ollama run qwen3:0.6b` | - |
-| Qwen3:1.7b * | 1.5 GB | 4 GB | `ollama run qwen3:1.7b` | - |
-| Granite3.1-dense | 8 GB | 16 GB | `ollama run granite3.1-dense` | Sí |
-| phi4-mini * | 2.5 GB | 3 GB | `ollama run phi4-mini` | Sí |
-| Qwen3:4b * | 2.6 GB | 6 GB | `ollama run qwen3:4b` | Sí |
-| WhiteRabbitNeo 7B | 4.5 GB | 8 GB | `ollama run WhiteRabbitNeo/WhiteRabbitNeo-2.5-Qwen-2.5-Coder-7B` | No |
-| Qwen3:8b * | 5.2 GB | 8 GB | `ollama run qwen3:8b` | **Sí** |
-| Qwen2.5-coder:7b | 4.7 GB | 8 GB | `ollama run qwen2.5-coder:7b` | Sí |
-| Llama3-Groq-Tool-Use:8b | 4.7 GB | 8 GB | `ollama run llama3-groq-tool-use:8b` | Sí |
-| Hermes3 (8b) | 4.7 GB | 8 GB | `ollama run hermes3` | Sí |
-| Mistral-Nemo:12b | 7 GB | 12 GB | `ollama run mistral-nemo` | Sí |
-| Qwen2.5-coder:14b * | 9 GB | 16 GB | `ollama run qwen2.5-coder:14b` | **Sí** |
-| Qwen3:14b | 9 GB | 16 GB | `ollama run qwen3:14b` | **Sí** |
-| DeepSeek-Coder-V2:16B * | 8.9 GB | 16 GB | `ollama run deepseek-coder-v2:16b` | No |
-| GPT-OSS 20B * | 13 GB | 16 GB | `ollama run gpt-oss:20b` | **Sí** |
-| Mistral-Small | 13 GB | 16 GB | `ollama run mistral-small` | **Sí** |
-| WhiteRabbitNeo 7B | 15 GB | 16 GB | `ollama run lazarevtill/WhiteRabbitNeo-2.5-Qwen-2.5-Coder-7B` | No |
-| Command-R | 20 GB | 24 GB | `ollama run command-r` | Sí |
-| Qwen2.5-coder:32b | 20 GB | 32 GB | `ollama run qwen2.5-coder:32b` | **Sí** |
-| Qwen3:32b | 20 GB | 32 GB | `ollama run qwen3:32b` | **Sí** |
-| qwen3.8:27b * | 18 GB | 32 GB | `ollama run qwen3.8:27b` | Sí |
-| qwen3.8:35b * | 18 GB | 32 GB | `ollama run qwen3.8:35b` | Sí |
-| Mixtral 8x7B * | 26 GB | 32 GB | `ollama run mixtral` | Sí |
-| Qwen3-Coder-30B-A3B-Instruct | 19 GB | 32 GB | `ollama run hf.co/moophlo/Qwen3-Coder-30B-A3B-Instruct-GGUF:Q4_K_M` | **Sí** |
-| qwen4:35b-a3b, abliterado para ciberdefensa | 19 GB | 32 GB | ollama run qwen4:35b-a3b | si |
-| Llama3-Groq-Tool-Use:70b | 40 GB | 48 GB | `ollama run llama3-groq-tool-use:70b` | **Sí** |
-| Hermes3/Hermes4 (70b) | 40 GB | 48 GB | `ollama run hermes3:70b` | **Sí** |
-| Athene-v2 | 40 GB | 48 GB | `ollama run athene-v2` | **Sí** |
-| Firefunction-v2 | 40 GB | 48 GB | `ollama run firefunction-v2` | Sí |
-| Llama3.3:70b | 40 GB | 48 GB | `ollama run llama3.3` | **Sí** |
-| Command-R-Plus | 59 GB | 64 GB | `ollama run command-r-plus` | Sí |
-
-
-### Top 10 recomendados, sin GPU, con CPU y 32 GB de RAM para: Cyber, Pentesting, Hacking, vulnerabilidades 
 
 | Modelo | -Peso- | -RAM- | Comando en Ollama | Tool Calling |
 |---|---|---|---|---|
@@ -158,11 +115,21 @@ ollama create qwen3-coder-cpu -f Modelfile
 ollama launch claude --model qwen3-coder-cpu
 ```
 
+```
+ollama pull qwen4:35b-a3b
 
+# 2. Crear el Modelfile con los ajustes de CPU
+cat > Modelfile << 'EOF'
+FROM qwen4:35b-a3b
+PARAMETER draft_num_predict 0
+PARAMETER num_ctx 16384
+PARAMETER num_thread 8
+EOF
+ollama create qwen4-cpu -f Modelfile
 
+ollama launch claude --model qwen4-cpu
 
-
-
+```
 
 ### Flujo de trabajo típico
 
