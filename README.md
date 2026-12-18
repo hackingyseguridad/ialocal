@@ -118,7 +118,7 @@ ollama launch claude --model qwen3-coder-cpu
 ```
 ollama pull qwen4:35b-a3b
 
-# 2. Crear el Modelfile con los ajustes de CPU
+# Crear el Modelfile con los ajustes de CPU
 cat > Modelfile << 'EOF'
 FROM qwen4:35b-a3b
 PARAMETER draft_num_predict 0
@@ -128,7 +128,6 @@ EOF
 ollama create qwen4-cpu -f Modelfile
 
 ollama launch claude --model qwen4-cpu
-
 ```
 
 ### Flujo de trabajo típico
