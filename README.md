@@ -125,13 +125,42 @@ Para usar un modelo local con **Claude Code** necesita: **Tool calling** (etique
 | Command-R-Plus | 59 GB | 64 GB | `ollama run command-r-plus` | Sí |
 
 
-### Top recomendados por RAM
+### Top 10 recomendados, sin GPU, con CPU y 32 GB de RAM para: Cyber, Pentesting, Hacking, vulnerabilidades 
 
-| RAM disponible | Modelos recomendados |
-|---|---|
-| 16 GB | `qwen3:8b`, `qwen3:14b`, `gpt-oss:20b` |
-| 32 GB | `qwen3-coder:30b`, `qwen2.5-coder:32b` |
-| 48 GB o más | `llama3.3`, `hermes3:70b` |
+| Modelo | -Peso- | -RAM- | Comando en Ollama | Tool Calling |
+|---|---|---|---|---|
+| Qwen2.5-Coder 7B | 4,7 GB | 8 GB | `ollama launch claude --model qwen2.5-coder:7b` | Parcial |
+| Llama 3.1 8B | 4,9 GB | 8 GB | `ollama launch claude --model llama3.1:8b` | Sí |
+| Qwen2.5-Coder 14B | 9 GB | 16 GB | `ollama launch claude --model qwen2.5-coder:14b` | Parcial |
+| DeepSeek-Coder-V2 16B | 8,9 GB | 16 GB | `ollama launch claude --model deepseek-coder-v2:16b` | Sí |
+| gpt-oss 20B | 14 GB | 16-24 GB | `codex --oss --local-provider ollama --model gpt-oss:20b` | Sí |
+| Qwen3 30B-A3B | 19 GB | 32 GB | `ollama launch claude --model qwen3:30b` | Sí |
+| Qwen3-Coder 30B-A3B | 19 GB | 32 GB | `ollama launch claude --model qwen3-coder:30b` | Sí |
+| Nemotron 3.5 Lightning 30B-A3B | 25 GB | 32 GB | `ollama launch claude --model nemotron-3.5-lightning:30b` | Sí |
+| Qwen3.6 35B-A3B | 22 GB | 32 GB | `ollama launch claude --model qwen3.6:35b-a3b` | Sí |
+| Qwen4 35B-A3B | 37 GB | 32 GB | `ollama launch claude --model qwen4:35b-a3b` | Sí |
+
+Si necesitamos adaptar el odelo antes para CPU 32GB con ollama:
+
+### Adaptar el modelo antes para CPU con 32 GB de RAM (Ollama)
+
+```
+ollama pull qwen3-coder:30b
+
+# Crear el Modelfile con los ajustes de CPU
+cat > Modelfile << 'EOF'
+FROM qwen3-coder:30b
+PARAMETER num_ctx 32768
+PARAMETER num_thread 8
+EOF
+ollama create qwen3-coder-cpu -f Modelfile
+
+ollama launch claude --model qwen3-coder-cpu
+```
+
+
+
+
 
 
 
