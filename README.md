@@ -83,9 +83,9 @@ Para usar un modelo local con **Claude Code** necesita: **Tool calling** (etique
 
 | Modelo | -Peso- | -RAM- | Comando en Ollama | Tool Calling |
 |---|---|---|---|---|
-| Qwen2.5-Coder 7B | 5 GB | 8 GB | `ollama launch claude --model qwen2.5-coder:7b` | Parcial |
+| Qwen2.5-Coder 7B | 5 GB | 8 GB | `ollama launch claude --model qwen2.5-coder:7b` | No |
 | Llama 3.1 8B | 5 GB | 8 GB | `ollama launch claude --model llama3.1:8b` | Sí |
-| Qwen2.5-Coder 14B | 10 GB | 16 GB | `ollama launch claude --model qwen2.5-coder:14b` | Parcial |
+| Qwen2.5-Coder 14B | 10 GB | 16 GB | `ollama launch claude --model qwen2.5-coder:14b` | No |
 | DeepSeek-Coder-V2 16B | 10 GB | 16 GB | `ollama launch claude --model deepseek-coder-v2:16b` | Sí |
 | gpt-oss 20B | 14 GB | 24 GB | `codex --oss --local-provider ollama --model gpt-oss:20b` | Sí |
 | Qwen3 30B-A3B | 19 GB | 32 GB | `ollama launch claude --model qwen3:30b` | Sí |
