@@ -254,6 +254,8 @@ https://github.com/hackingyseguridad/ialocal/blob/main/CYBER.md
 | Qwen3.8-27B | <https://huggingface.co/Qwen/Qwen3.8-27B> |
 | Qwen4 35B-A3B | <https://huggingface.co/Qwen/Qwen4-35B-A3B> |
 | cabalbl4/qwen4-35b-a3b:q4_K_M-mtp | <https://ollama.com/cabalbl4/qwen4-35b-a3b:q4_K_M-mtp> |
+| sergiogmn/Qwen4-35B-A3B-Cyber-GGUF | <https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF> |
+| InfronAI/Qwen4-35B-A3B-Cyber | https://huggingface.co/InfronAI/Qwen4-35B-A3B-Cyber |
 | Repositorio OpenAI Codex (Apache-2.0, Rust) | <https://github.com/openai/codex> |
 | Kali Linux | <https://kali.org/get-kali/> |
 | Enlace adicional | <http://goo.gl/ID8XBX> |
