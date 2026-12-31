@@ -81,7 +81,7 @@ También es posible integrarlo en combinación con Claude Code como front-end, c
 **Tool calling** permite ejecutar de forma externa al modelo comandos en el sistema operativo sobre el que corre. 
 Para usar un modelo local con **Claude Code** necesita: **Tool calling** (etiqueta `tools` en [ollama.com/library](https://ollama.com/library)), **contexto largo** (32k-64k tokens) y buena capacidad de seguir instrucciones agénticas (encadenar Read/Edit/Bash sin romper el JSON).
 
-| Modelo | Peso | RAM | Tool calling | Instalación con Ollama |
+| Modelo | Peso-GB | RAM | Tool calling | Instalación con Ollama |
 |---|---|---|---|---|
 | DeepSeek-Coder-V2 16B | 9 GB | 16 GB | No | `ollama pull deepseek-coder-v2:16b` |
 | gpt-oss 20B | 14 GB | 24 GB | Sí | `ollama pull gpt-oss:20b` |
