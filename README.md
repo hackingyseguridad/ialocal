@@ -76,23 +76,29 @@ ollama run llama3.2:1b
 
 También es posible integrarlo en combinación con Claude Code como front-end, con OpenCode o con Codex, siguiendo el mismo patrón de comando.
 
-### Top 10 recomendados, sin GPU, con CPU y <32 GB de RAM para: Cyber, Pentesting, Hacking, vulnerabilidades 
+### Top recomendados, sin GPU, con CPU y <32 GB de RAM para: Cyber, Pentesting, Hacking, vulnerabilidades 
 
 **Tool calling** permite ejecutar de forma externa al modelo comandos en el sistema operativo sobre el que corre. 
 Para usar un modelo local con **Claude Code** necesita: **Tool calling** (etiqueta `tools` en [ollama.com/library](https://ollama.com/library)), **contexto largo** (32k-64k tokens) y buena capacidad de seguir instrucciones agénticas (encadenar Read/Edit/Bash sin romper el JSON).
 
-| Modelo | -Peso- | -RAM- | Comando en Ollama | Tool Calling |
+| Modelo | Peso | RAM | Tool calling | Instalación con Ollama |
 |---|---|---|---|---|
-| Qwen2.5-Coder 7B | 5 GB | 8 GB | `ollama launch claude --model qwen2.5-coder:7b` | No |
-| Llama 3.1 8B | 5 GB | 8 GB | `ollama launch claude --model llama3.1:8b` | Sí |
-| Qwen2.5-Coder 14B | 10 GB | 16 GB | `ollama launch claude --model qwen2.5-coder:14b` | No |
-| DeepSeek-Coder-V2 16B | 10 GB | 16 GB | `ollama launch claude --model deepseek-coder-v2:16b` | Sí |
-| gpt-oss 20B | 14 GB | 24 GB | `codex --oss --local-provider ollama --model gpt-oss:20b` | Sí |
-| Qwen3 30B-A3B | 19 GB | 32 GB | `ollama launch claude --model qwen3:30b` | Sí |
-| Qwen3-Coder 30B-A3B | 19 GB | 32 GB | `ollama launch claude --model qwen3-coder:30b` | Sí |
-| Nemotron 3.5 Lightning 30B-A3B | 25 GB | 32 GB | `ollama launch claude --model nemotron-3.5-lightning:30b` | Sí |
-| Qwen3.6 35B-A3B | 22 GB | 32 GB | `ollama launch claude --model qwen3.6:35b-a3b` | Sí |
-| Qwen4 35B-A3B | 37 GB | 32 GB | `ollama launch claude --model qwen4:35b-a3b` | Sí |
+| DeepSeek-Coder-V2 16B | 8,9 GB | 16 GB | No | `ollama pull deepseek-coder-v2:16b` |
+| gpt-oss 20B | 14 GB | 24 GB | Sí | `ollama pull gpt-oss:20b` |
+| LFM2 24B-A2B | 16 GB | 32 GB | Sí | `ollama pull lfm2:24b` |
+| Gemma 4 26B-A4B | 18 GB | 32 GB | Sí | `ollama pull gemma4:26b` |
+| Qwen3.6 27B | 18 GB | 32 GB | Sí | `ollama pull qwen3.6:27b` |
+| Qwen3.8 27B | 18 GB | 32 GB | Sí | `ollama pull qwen3.8:27b` |
+| Qwen3 30B-A3B | 19 GB | 32 GB | Sí | `ollama pull qwen3:30b` |
+| Qwen3-Coder 30B-A3B | 19 GB | 32 GB | Sí | `ollama pull qwen3-coder:30b` |
+| GLM-4.7-Flash 30B-A3B | 19 GB | 32 GB | Sí | `ollama pull glm-4.7-flash` |
+| Muse Glimmer 1.5 30B | 19 GB | 32 GB | Sí | `ollama pull muse-glimmer-1.5:30b` |
+| Qwen3.6 35B-A3B | 23 GB | 32 GB | Sí | `ollama pull qwen3.6:35b-a3b` |
+| Nemotron 3.5 Lightning 30B-A3B | 25 GB | 32 GB | Sí | `ollama pull nemotron-3.5-lightning:30b-a3b-q4_K_M` |
+| Qwen4 35B-A3B Cyber (Q3_K_M) | 29 GB | 32 GB (muy justo) | Sí | `ollama run hf.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF:Q3_K_M` |
+| Qwen4 35B-A3B | 37 GB | 48 GB | Sí | `ollama pull qwen4:35b-a3b` |
+
+
 
 Si necesitamos adaptar el modelo antes para CPU 32GB con ollama:
 
