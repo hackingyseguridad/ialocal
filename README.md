@@ -227,6 +227,7 @@ Qwen4:35b-a3b abliterado
 
 <img style="float:left" alt="http://hackingyseguridad.com/" src="https://github.com/hackingyseguridad/ialocal/blob/main/qwen4.png">
 
+https://github.com/hackingyseguridad/ialocal/blob/main/CYBER.md
 
 
 ---
