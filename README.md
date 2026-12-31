@@ -105,17 +105,19 @@ Si necesitamos adaptar el modelo antes para CPU 32GB con ollama:
 ### Adaptar el modelo antes para CPU con 32 GB de RAM (Ollama)
 
 ```
-ollama pull qwen3-coder:30b
-
-# Crear el Modelfile con los ajustes de CPU
-cat > Modelfile << 'EOF'
-FROM qwen3-coder:30b
-PARAMETER num_ctx 32768
-PARAMETER num_thread 8
+ollama run hf.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF:Q3_K_M
+set -e
+cat > Modelfile.qwen4-cyber-cpu <<'EOF'
+FROM hf.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF:Q3_K_M
+PARAMETER num_ctx 8192
+PARAMETER temperature 1.0
+PARAMETER top_p 0.95
+PARAMETER top_k 20
+PARAMETER min_p 0
+SYSTEM """Responde en castellano."""
 EOF
-ollama create qwen3-coder-cpu -f Modelfile
-
-ollama launch claude --model qwen3-coder-cpu
+ollama create qwen4-cyber-cpu -f Modelfile.qwen4-cyber-cpu
+ollama run qwen4-cyber-cpu"
 ```
 
 ```
