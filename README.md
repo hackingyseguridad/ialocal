@@ -83,7 +83,7 @@ Para usar un modelo local con **Claude Code** necesita: **Tool calling** (etique
 
 | Modelo | Peso | RAM | Tool calling | Instalación con Ollama |
 |---|---|---|---|---|
-| DeepSeek-Coder-V2 16B | 8,9 GB | 16 GB | No | `ollama pull deepseek-coder-v2:16b` |
+| DeepSeek-Coder-V2 16B | 9 GB | 16 GB | No | `ollama pull deepseek-coder-v2:16b` |
 | gpt-oss 20B | 14 GB | 24 GB | Sí | `ollama pull gpt-oss:20b` |
 | LFM2 24B-A2B | 16 GB | 32 GB | Sí | `ollama pull lfm2:24b` |
 | Gemma 4 26B-A4B | 18 GB | 32 GB | Sí | `ollama pull gemma4:26b` |
