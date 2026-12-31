@@ -95,7 +95,7 @@ Para usar un modelo local con **Claude Code** necesita: **Tool calling** (etique
 | Muse Glimmer 1.5 30B | 19 GB | 32 GB | Sí | `ollama pull muse-glimmer-1.5:30b` |
 | Qwen3.6 35B-A3B | 23 GB | 32 GB | Sí | `ollama pull qwen3.6:35b-a3b` |
 | Nemotron 3.5 Lightning 30B-A3B | 25 GB | 32 GB | Sí | `ollama pull nemotron-3.5-lightning:30b-a3b-q4_K_M` |
-| Qwen4 35B-A3B Cyber (Q3_K_M) | 29 GB | 32 GB (muy justo) | Sí | `ollama run hf.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF:Q3_K_M` |
+| Qwen4 35B-A3B Cyber (Q3_K_M) | 29 GB | 32 GB | Sí | `ollama run hf.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF:Q3_K_M` |
 | Qwen4 35B-A3B | 37 GB | 48 GB | Sí | `ollama pull qwen4:35b-a3b` |
 
 
