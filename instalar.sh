@@ -149,6 +149,7 @@ echo " "
 echo "== Instalando Harness de DeepSeek =="
 echo "Requiere API Key de DeepSeek: https://platform.deepseek.com/sign_in"
 
+curl -fsSL https://raw.githubusercontent.com/peiyuwang54/deepseek-harness-cli/master/apps/cli/install/install.sh -o /tmp/deepseek-install.sh
 curl -fsSL https://raw.githubusercontent.com/peiyuwang54/deepseek-harness-cli/master/apps/cli/install/install.sh | sh
 
 echo "...."
