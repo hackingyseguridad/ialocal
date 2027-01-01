@@ -1,16 +1,24 @@
 #!/bin/sh
-# (R) hackingyseguridad.com 2026
-# Script Bash Shell 1.0.x para ejecutar interface Claude Code, con ollana, impulsado por otro modelo offline
-# Tenemos que instalar Ollama
-#  curl -fsSL https://ollama.com/install.sh | sh
-# Tenemos que instalar primero Claude , con API Gratuita, sin saldo ni inscripcion
-#  curl -fsSL https://claude.ai/install.sh | bash
+# (R) hackingyseguridad.com 2027
+# Claude Code + Ollama + Qwen4 Cyber CPU
+# Version 1.0.4
+# Contexto: 32768 tokens
+# Ejecucion local mediante CPU
+
+set -e
+
+MODELO_BASE="hf.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF:Q3_K_M"
+MODELO="qwen4-cyber-cpu:latest"
+CONTEXTO="32768"
+MODELFILE="Modelfile.qwen4-cyber-cpu"
+
+export PATH="$HOME/.local/bin:$PATH"
+export LANG=es_ES.UTF-8
+export LC_ALL=es_ES.UTF-8
+
+clear
 echo
-echo "... "
-echo
-ollama -v
-echo " "
-cat << 'EOF'
+cat <<'EOF'
  ██████  ██       █████  ██    ██ ██████  ███████
 ██       ██      ██   ██ ██    ██ ██   ██ ██
 ██       ██      ███████ ██    ██ ██   ██ █████
@@ -23,99 +31,82 @@ cat << 'EOF'
 ██       ██   ██ ██   ██ ██
  ██████  ██████  ██████  ███████
 EOF
+
 echo
-~/.local/bin/./claude -V
-claude doctor
+echo "hackingyseguridad.com -- v1.0.4"
+echo "Claude Code + Ollama + Qwen4 Cyber CPU"
+echo "Modelo: $MODELO"
+echo "Contexto: $CONTEXTO tokens"
 echo
-echo "Interface CLAUDE CODE , impulsado por otro modelo online:cloud: -- hackingyseguridad.com -- v1.0 "
-echo "/"
-export LANG=es_US.UTF-8
-export LC_ALL=es_ES.UTF-8
-sleep 3
 
-# Ollama + qwen3-coder:30b (A3B) en CPU, sin GPU, 32 GB de RAM,
-# combinado con Claude Code como agente.
-# Sintaxis shell antigua y simple, compatible con bash 1.0.x / sh.
-#
-#   sh claudecode.sh crear    solo descarga y crea, sin arrancar
-#   sh claudecode.sh chat     arranca solo el chat de Ollama
+# Comprobar aplicaciones
 
-
-MODELO_BASE="qwen3-coder:30b"
-MODELO_CPU="qwen3-coder-cpu"
-CONTEXTO="32768"
-
-# Hilos: nucleos fisicos si se puede saber, si no 8
-HILOS="8"
-if command -v nproc >/dev/null 2>&1; then
-    HILOS=`nproc`
-fi
-
-# Comprobar que ollama existe
-if ! command -v ollama >/dev/null 2>&1; then
-    echo "Error: no se encuentra ollama en el PATH."
-    echo "Instala Ollama y vuelve a intentarlo."
+command -v ollama >/dev/null 2>&1 || {
+    echo "Error: Ollama no esta instalado."
     exit 1
-fi
+}
 
-# Ajustes que ayudan en CPU con contexto largo
-OLLAMA_FLASH_ATTENTION="1"
-OLLAMA_KV_CACHE_TYPE="q8_0"
-export OLLAMA_FLASH_ATTENTION OLLAMA_KV_CACHE_TYPE
-
-echo "Descargando $MODELO_BASE (unos 19 GB; si ya esta, no lo repite)..."
-ollama pull "$MODELO_BASE"
-if [ $? -ne 0 ]; then
-    echo "Error al descargar $MODELO_BASE"
+command -v claude >/dev/null 2>&1 || {
+    echo "Error: Claude Code no esta instalado."
     exit 1
-fi
+}
 
-# Crear la variante CPU con contexto e hilos sensatos
-DIR_TMP="/tmp/ollama-claude-cpu-$$"
-mkdir -p "$DIR_TMP"
-if [ $? -ne 0 ]; then
-    echo "Error: no se pudo crear $DIR_TMP"
+ollama --version
+claude --version
+
+# Comprobar servidor Ollama
+
+ollama list >/dev/null || {
+    echo "Error: el servidor Ollama no esta disponible."
     exit 1
+}
+
+# Descargar modelo base solamente si no existe
+
+if ! ollama show "$MODELO_BASE" >/dev/null 2>&1; then
+    echo "Descargando modelo base..."
+    ollama pull "$MODELO_BASE"
 fi
 
-cat > "$DIR_TMP/Modelfile" <<EOF
+# Configurar modelo para CPU y contexto de 32K
+
+cat > "$MODELFILE" <<EOF
 FROM $MODELO_BASE
 PARAMETER num_ctx $CONTEXTO
-PARAMETER num_thread $HILOS
+PARAMETER num_gpu 0
+PARAMETER temperature 1.0
+PARAMETER top_p 0.95
+PARAMETER top_k 20
+PARAMETER min_p 0
+SYSTEM """Responde en castellano."""
 EOF
 
-echo "Creando la variante $MODELO_CPU (contexto $CONTEXTO, $HILOS hilos)..."
-ollama create "$MODELO_CPU" -f "$DIR_TMP/Modelfile"
-ESTADO=$?
-rm -rf "$DIR_TMP"
-if [ $ESTADO -ne 0 ]; then
-    echo "Error al crear $MODELO_CPU"
-    exit 1
-fi
+# Actualizar modelo
 
-echo ""
-echo "Listo: $MODELO_CPU en CPU, sin GPU."
-echo "Recuerda no exponer el puerto 11434 a la red."
-echo ""
+echo
+echo "Configurando $MODELO..."
 
-if [ "$1" = "crear" ]; then
-    echo "Para arrancar Claude Code con el modelo local:"
-    echo "  ollama launch claude --model $MODELO_CPU"
-    exit 0
-fi
+ollama stop "$MODELO" 2>/dev/null || true
+ollama create "$MODELO" -f "$MODELFILE"
 
-if [ "$1" = "chat" ]; then
-    echo "Arrancando el chat de Ollama (Ctrl+D para salir)..."
-    exec ollama run "$MODELO_CPU"
-fi
+echo
+ollama show "$MODELO" --parameters
+echo
 
-# Por defecto: Claude Code como agente contra Ollama en local
-if command -v claude >/dev/null 2>&1; then
-    echo "Arrancando Claude Code con $MODELO_CPU..."
-    exec ollama launch claude --model "$MODELO_CPU"
-else
-    echo "No se encuentra Claude Code (claude) en el PATH."
-    echo "Arranco solo el chat de Ollama (Ctrl+D para salir)..."
-    exec ollama run "$MODELO_CPU"
-fi
+# Conexion local Claude Code + Ollama
+
+unset ANTHROPIC_API_KEY
+
+export ANTHROPIC_BASE_URL="http://127.0.0.1:11434"
+export ANTHROPIC_AUTH_TOKEN="ollama"
+export CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1
+
+echo "Servidor: $ANTHROPIC_BASE_URL"
+echo "Modelo: $MODELO"
+echo "Contexto: $CONTEXTO"
+echo
+echo "Iniciando Claude Code..."
+echo
+
+exec claude --model "$MODELO"
 
