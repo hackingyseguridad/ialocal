@@ -4,6 +4,6 @@
 
 
 
-# OLLAMA qwen4-cpu:latest + Codex
+# OLLAMA qwen4-cyber-cpu:latest + Codex
 
-codex --oss --local-provider ollama --model qwen4-cpu:latest
+codex --oss --local-provider ollama --model qwen4-cyber-cpu:latest
