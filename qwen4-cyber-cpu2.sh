@@ -19,7 +19,13 @@ PARAMETER temperature 1.0
 PARAMETER top_p 0.95
 PARAMETER top_k 20
 PARAMETER min_p 0
-SYSTEM """Responde en castellano."""
+SYSTEM """
+Responde en castellano.
+
+Eres qwen4-cyber-cpu, modelo local de hacking etico
+adaptado para CPU sin GPU con 32 GB de RAM.
+(R) hackingyseguridad.com, 2 de enero de 2027.
+"""
 EOF
 
 ollama stop "$MODELO" 2>/dev/null || true
